@@ -1,0 +1,236 @@
+<!doctype html>
+<!-- Copyright 2026 Tucano contributors. Tucano's home page: what it is and where to download it. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <!-- Only this page's own files; nothing from other sites, no forms, no frames -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tucano: chat, calls and screen sharing with your friends. Free, open source, no subscription. For Windows and Linux.">
+  <meta property="og:title" content="Tucano: suas calls, sem limites">
+  <meta property="og:description" content="Chat, calls e compartilhamento de tela com seus amigos. Grátis, código aberto, sem assinatura. Para Windows e Linux.">
+  <meta property="og:type" content="website">
+  <title>Tucano: suas calls, sem limites</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="logo.svg" alt="" width="32" height="32">
+      <span>Tucano</span>
+    </a>
+    <nav>
+      <a href="#features" data-t="navFeatures">Recursos</a>
+      <a href="#compare" data-t="navCompare">Comparar</a>
+      <a href="#faq" data-t="navFaq">Dúvidas</a>
+      <button type="button" class="lang" id="lang" aria-label="Change language">EN</button>
+      <a class="button small primary" href="#download" data-t="navDownload">Baixar</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow" data-t="heroEyebrow">Grátis · Código aberto · Sem assinatura</p>
+        <h1 data-t="heroTitle">Suas calls, sem limites.</h1>
+        <p class="lead" data-t="heroLead">Chat, calls de voz e vídeo e compartilhamento de tela com áudio, para jogar e conversar com os amigos. Tudo liberado, sem pagar nada, e suas conversas são suas.</p>
+        <div class="downloads">
+          <a class="button big" id="hero-windows" href="https://github.com/wanto-h/tucano-releases/releases/download/windows-latest/Tucano-Setup.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>
+            <span><b data-t="dlWindows">Baixar para Windows</b><small data-t="dlWindowsSub">Windows 10 e 11 · 64 bits</small></span>
+          </a>
+          <a class="button big" id="hero-linux" href="https://github.com/wanto-h/tucano-releases/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.2 0-3.5 1.9-3.5 4.3 0 1.3.3 2.2-.4 3.4C7 11.5 5.5 13.4 5.5 16c0 .6.1 1.1.2 1.6-.6.3-1.4.6-1.6 1.3-.2.9 1 1.3 2.3 1.8 1.2.5 2.1 1.3 3.1 1.3.8 0 1.3-.5 1.6-1h1.8c.3.5.8 1 1.6 1 1 0 1.9-.8 3.1-1.3 1.3-.5 2.5-.9 2.3-1.8-.2-.7-1-1-1.6-1.3.1-.5.2-1 .2-1.6 0-2.6-1.5-4.5-2.6-6.3-.7-1.2-.4-2.1-.4-3.4C15.5 3.9 14.2 2 12 2zm-1.3 4.2c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zm2.6 0c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zM12 9.3c.9 0 2 .6 2 1.1s-1.1 1.2-2 1.2-2-.7-2-1.2 1.1-1.1 2-1.1z"/></svg>
+            <span><b data-t="dlLinux">Baixar para Linux</b><small data-t="dlLinuxSub">AppImage · roda em qualquer distro</small></span>
+          </a>
+        </div>
+        <p class="fineprint" data-t="heroFine">Atualiza sozinho. Você entra com uma conta Matrix, que pode criar de graça no próprio app.</p>
+      </div>
+
+      <!-- A drawing of the app, made of HTML (no screenshots to keep in sync) -->
+      <div class="mock" aria-hidden="true">
+        <div class="mock-window">
+          <div class="mock-side">
+            <div class="mock-title">Ditadura</div>
+            <div class="mock-cat" data-t="mockText">Texto</div>
+            <div class="mock-room"># geral</div>
+            <div class="mock-room"># memes</div>
+            <div class="mock-cat" data-t="mockVoice">Voz</div>
+            <div class="mock-room on"><span class="spk"></span>Squad <em>3 Live</em></div>
+            <div class="mock-member speaking"><i class="av a1"></i>Luckz</div>
+            <div class="mock-member"><i class="av a2"></i>Wanto<span class="mute"></span></div>
+            <div class="mock-member"><i class="av a3"></i>Bia<span class="share"></span></div>
+            <div class="mock-room"><span class="spk"></span>Lobby</div>
+          </div>
+          <div class="mock-main">
+            <div class="mock-stage">
+              <div class="mock-screen">
+                <span class="mock-live">LIVE</span>
+                <span class="mock-watch" data-t="mockWatch">2 assistindo</span>
+              </div>
+              <div class="mock-tiles">
+                <i class="tile speaking"></i><i class="tile"></i><i class="tile"></i>
+              </div>
+            </div>
+            <div class="mock-bar"><i></i><i></i><i class="red"></i><i></i></div>
+          </div>
+        </div>
+        <div class="mock-overlay">
+          <div class="ov speaking"><i class="av a1"></i>Luckz</div>
+          <div class="ov"><i class="av a2"></i>Wanto</div>
+          <div class="ov"><i class="av a3"></i>Bia</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coming from Discord -->
+    <section class="familiar">
+      <h2 data-t="famTitle">Vem do Discord? Você já sabe usar.</h2>
+      <p class="section-lead" data-t="famLead">O jeito de usar é o mesmo que você já conhece. A diferença é o que vem junto.</p>
+      <div class="pairs">
+        <div><b data-t="fam1a">Servidores</b><span>→</span><b data-t="fam1b">Espaços</b></div>
+        <div><b data-t="fam2a">Canais de texto e voz</b><span>→</span><b data-t="fam2b">Salas de texto e voz</b></div>
+        <div><b data-t="fam3a">Link de convite</b><span>→</span><b data-t="fam3b">Link de convite, com pedido para entrar</b></div>
+        <div><b data-t="fam4a">Overlay no jogo</b><span>→</span><b data-t="fam4b">Overlay, e bem mais personalizável</b></div>
+        <div><b data-t="fam5a">Transmitir a tela</b><span>→</span><b data-t="fam5b">Compartilhar a tela com áudio, sem pagar</b></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <h2 data-t="featTitle">O que só o Tucano tem</h2>
+      <div class="grid">
+        <article class="feature highlight">
+          <div class="icon">⇄</div>
+          <h3 data-t="f1t">Duas calls ao mesmo tempo</h3>
+          <p data-t="f1p">Fale em uma call e só escute outra, com volume separado. Troque de uma para a outra com um clique.</p>
+        </article>
+        <article class="feature highlight">
+          <div class="icon">🖥</div>
+          <h3 data-t="f2t">Tela com áudio, em alta qualidade</h3>
+          <p data-t="f2p">Compartilhe a tela com o som do jogo ou do filme, codificado pela placa de vídeo. Sem assinatura para liberar qualidade. No Linux também.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">👀</div>
+          <h3 data-t="f3t">Assista só o que quiser</h3>
+          <p data-t="f3p">As telas compartilhadas só carregam quando você abre. E todo mundo vê quem está assistindo cada uma.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🎧</div>
+          <h3 data-t="f4t">Surdo, mas ouvindo a tela</h3>
+          <p data-t="f4p">Ensurdeceu a call? Você continua ouvindo o áudio da tela que está assistindo.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🎮</div>
+          <h3 data-t="f5t">Overlay do seu jeito</h3>
+          <p data-t="f5p">Quem está na call por cima do jogo ou da área de trabalho. Escolha posição, cores, transparência, tamanho, quem aparece e um atalho.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🔊</div>
+          <h3 data-t="f6t">Veja quem está na call antes de entrar</h3>
+          <p data-t="f6p">Na lista de salas aparece quem está em cada call, quem está falando, quem está mutado e quem compartilha a tela.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🔒</div>
+          <h3 data-t="f7t">Criptografia de ponta a ponta</h3>
+          <p data-t="f7p">Mensagens privadas e calls criptografadas: só quem está na conversa consegue ler e ouvir.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🌐</div>
+          <h3 data-t="f8t">Sua conta é sua</h3>
+          <p data-t="f8p">O Tucano usa o Matrix, uma rede aberta: nenhuma empresa é dona da sua conta. Ela funciona em outros apps Matrix e você pode até ter seu próprio servidor.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">⬆</div>
+          <h3 data-t="f9t">Feito junto com quem usa</h3>
+          <p data-t="f9p">Atualiza sozinho, mostra o que mudou em cada versão e tem um botão para reportar bug direto para quem faz o app.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section id="compare">
+      <h2 data-t="cmpTitle">Tucano ou Discord?</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th></th><th>Tucano</th><th>Discord</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-t="c1">Preço</td><td class="yes" data-t="c1t">Grátis, tudo liberado</td><td data-t="c1d">Grátis, com extras no Nitro (pago)</td></tr>
+            <tr><td data-t="c2">Tela em alta qualidade</td><td class="yes" data-t="c2t">Sem pagar</td><td data-t="c2d">Acima de 720p só com Nitro</td></tr>
+            <tr><td data-t="c3">Duas calls ao mesmo tempo</td><td class="yes" data-t="yes">Sim</td><td class="no" data-t="no">Não</td></tr>
+            <tr><td data-t="c4">Mensagens criptografadas de ponta a ponta</td><td class="yes" data-t="yes">Sim</td><td class="no" data-t="no">Não</td></tr>
+            <tr><td data-t="c5">Código aberto</td><td class="yes" data-t="yes">Sim</td><td class="no" data-t="no">Não</td></tr>
+            <tr><td data-t="c6">Conta que nenhuma empresa controla</td><td class="yes" data-t="yes">Sim (Matrix)</td><td class="no" data-t="no">Não</td></tr>
+            <tr><td data-t="c7">Overlay no jogo</td><td class="yes" data-t="c7t">Sim, bem personalizável</td><td data-t="yes">Sim</td></tr>
+            <tr><td data-t="c8">Celular e Mac</td><td data-t="c8t">Ainda não (use o Element no celular)</td><td class="yes" data-t="yes">Sim</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fineprint" data-t="cmpNote">Comparação com o Discord gratuito, em dezembro de 2026. Discord é marca da Discord Inc.; o Tucano não tem ligação com ela.</p>
+    </section>
+
+    <!-- Steps -->
+    <section class="steps">
+      <h2 data-t="stepsTitle">Comece em 3 passos</h2>
+      <ol>
+        <li><b data-t="s1t">Baixe e instale</b><span data-t="s1p">Um clique no Windows. No Linux, é só dar permissão de execução ao AppImage.</span></li>
+        <li><b data-t="s2t">Crie sua conta</b><span data-t="s2p">De graça, no próprio app. Já tem conta Matrix ou Element? Entre com ela.</span></li>
+        <li><b data-t="s3t">Chame a galera</b><span data-t="s3p">Mande um link de convite. Quem não tiver o Tucano cai numa página que oferece o download.</span></li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2 data-t="faqTitle">Dúvidas</h2>
+      <details>
+        <summary data-t="q1">É grátis mesmo?</summary>
+        <p data-t="a1">Sim. Não tem assinatura, plano pago nem anúncio. O código é aberto: qualquer pessoa pode conferir o que o app faz.</p>
+      </details>
+      <details>
+        <summary data-t="q2">Meus amigos precisam usar o Tucano?</summary>
+        <p data-t="a2">Para aproveitar tudo, sim. Mas como é Matrix, quem usa outro app Matrix (como o Element) também conversa e entra nas calls com você.</p>
+      </details>
+      <details>
+        <summary data-t="q3">O overlay funciona em qualquer jogo?</summary>
+        <p data-t="a3">Funciona em jogos em janela ou em "tela cheia sem bordas". Em tela cheia exclusiva o jogo cobre o overlay, porque o Tucano não injeta nada no jogo (e não arrisca o anti-cheat).</p>
+      </details>
+      <details>
+        <summary data-t="q4">Tem para celular ou Mac?</summary>
+        <p data-t="a4">Ainda não. Por enquanto é para Windows e Linux. No celular, dá para usar o Element com a mesma conta.</p>
+      </details>
+      <details>
+        <summary data-t="q5">O Windows avisou que o app é desconhecido. É seguro?</summary>
+        <p data-t="a5">O aviso aparece porque o instalador ainda não tem assinatura digital paga. Clique em "Mais informações" e depois em "Executar assim mesmo". O código do Tucano é aberto e pode ser conferido.</p>
+      </details>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="cta">
+      <img src="logo.svg" alt="" width="64" height="64">
+      <h2 data-t="ctaTitle">Bora pra call?</h2>
+      <p data-t="ctaLead">Baixe o Tucano e chame seus amigos.</p>
+      <div class="downloads center">
+        <a class="button big" id="cta-windows" href="https://github.com/wanto-h/tucano-releases/releases/download/windows-latest/Tucano-Setup.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>
+          <span><b data-t="dlWindows">Baixar para Windows</b><small data-t="dlWindowsSub">Windows 10 e 11 · 64 bits</small></span>
+        </a>
+        <a class="button big" id="cta-linux" href="https://github.com/wanto-h/tucano-releases/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.2 0-3.5 1.9-3.5 4.3 0 1.3.3 2.2-.4 3.4C7 11.5 5.5 13.4 5.5 16c0 .6.1 1.1.2 1.6-.6.3-1.4.6-1.6 1.3-.2.9 1 1.3 2.3 1.8 1.2.5 2.1 1.3 3.1 1.3.8 0 1.3-.5 1.6-1h1.8c.3.5.8 1 1.6 1 1 0 1.9-.8 3.1-1.3 1.3-.5 2.5-.9 2.3-1.8-.2-.7-1-1-1.6-1.3.1-.5.2-1 .2-1.6 0-2.6-1.5-4.5-2.6-6.3-.7-1.2-.4-2.1-.4-3.4C15.5 3.9 14.2 2 12 2zm-1.3 4.2c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zm2.6 0c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zM12 9.3c.9 0 2 .6 2 1.1s-1.1 1.2-2 1.2-2-.7-2-1.2 1.1-1.1 2-1.1z"/></svg>
+          <span><b data-t="dlLinux">Baixar para Linux</b><small data-t="dlLinuxSub">AppImage · roda em qualquer distro</small></span>
+        </a>
+      </div>
+      <p class="fineprint"><a href="https://github.com/wanto-h/tucano-releases/releases" rel="noopener noreferrer" data-t="allVersions">Todas as versões e novidades</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-t="footer">Tucano é feito sobre o Cinny e o Element Call, projetos de código aberto, e usa a rede Matrix.</p>
+  </footer>
+</body>
+</html>
